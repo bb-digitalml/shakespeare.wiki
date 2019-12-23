@@ -29,6 +29,7 @@ there’s the respect That makes calamity of so long life;
 ### Suffering 
 For who would bear,   
 The whips and scorns of time,    
+
 The oppressor’s wrong,   
 The proud man’s contumely,  
 The pangs of despised love,   
