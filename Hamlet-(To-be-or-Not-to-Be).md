@@ -1,3 +1,7 @@
+Opening --> SvD --> D Wish
+Transition --> Mortal D--> S D S
+Unknown Conscience
+
 # Part One (Known)
 ### Opening
 To be, or not to be? That is the question.
@@ -22,7 +26,7 @@ ay, there’s the rub;
 For in that sleep of death,
 what dreams may come  
 
-### Death of Mortality
+### Mortal Death
 When we have shuffled off this mortal coil, Must give us pause:  
 there’s the respect That makes calamity of so long life;    
 
