@@ -1,9 +1,11 @@
-Opening --> SvD --> D Wish
-Transition --> Mortal D--> S D S
+```
+Begin --> SvD --> D Wish
+Begin --> MD  --> SSS
 Unknown Conscience
+```
 
 # Part One (Known)
-### Opening
+### Begin
 To be, or not to be? That is the question.
  
 ### Suffering vs Death
@@ -21,7 +23,7 @@ That flesh is heir to, *(sigh)*
 To die, to sleep; To sleep: perchance to dream:  
    
 # Part II (Journey to the Unknown)
-### Transition
+### Begin
 ay, there’s the rub;  
 For in that sleep of death,
 what dreams may come  
