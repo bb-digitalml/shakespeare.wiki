@@ -28,14 +28,14 @@ When we have shuffled off this mortal coil, Must give us pause:
 there’s the respect That makes calamity of so long life;    
 
 ### Suffering 
-For who would bear, 
-the whips and scorns of time,    
+For who would bear,   
+The whips and scorns of time,    
 The oppressor’s wrong,   
-the proud man’s contumely,  
+The proud man’s contumely,  
 The pangs of despised love,   
-the law’s delay,  
+The law’s delay,  
 The insolence of office and    
-the spurns That patient merit of the unworthy takes,  
+The spurns that patient merit of the unworthy takes,  
 
 ### Suicide
 When he himself might his quietus make  
@@ -47,8 +47,9 @@ To grunt and sweat under a weary life,
 
 # Part III (Unknown)
 But that the dread of something, after death,  
-The **undiscover’d country** from whose bourn No traveller returns,  
+The **undiscover’d country** from whose bourn   
 
+No traveller returns,   
 puzzles the will,   
 
 And makes us rather **bear** those ills we have    
