@@ -1,3 +1,4 @@
+# Part One (Death)
 ### Opening
 To be, or not to be? That is the question.
  
@@ -16,12 +17,13 @@ That flesh is heir to, *(sigh)*
 **’tis a consummation Devoutly to be wish’d.**    
 To die, to sleep; To sleep: perchance to dream:  
    
-### Beyond Death
+# Part II (Beyond Death)
+### Transition
 ay, there’s the rub;  
 For in that sleep of death,
 what dreams may come  
 
-### Intro Unknown
+### Death of Mortality
 When we have shuffled off this mortal coil, Must give us pause:  
 there’s the respect That makes calamity of so long life;    
 
