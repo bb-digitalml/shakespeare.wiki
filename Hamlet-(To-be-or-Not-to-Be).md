@@ -8,8 +8,7 @@ The slings and arrows of outrageous fortune, Or
 to take arms against a sea of troubles and by opposing, **end them?**  
  
 ### Death Wish
-To die,  
-to sleep, No more;    
+To die, to sleep, No more;      
 and by a sleep, to say,  
 We end the heart-ache and the thousand natural shocks  
 That flesh is heir to, *(sigh)*    
