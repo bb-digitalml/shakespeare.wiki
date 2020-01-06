@@ -1,13 +1,9 @@
 #### Part I (Sarcasm)
 To be, or not to be? That is the question.  
+Whether ’tis nobler in the mind to suffer The slings and arrows of outrageous fortune, Or **(Irresponsible)**   
+to take arms against a sea of troubles and by opposing, end them? **(Responsible)**  
 
-#### Irresponsible...
-Whether ’tis nobler in the mind to suffer The slings and arrows of outrageous fortune, Or    
-
-#### Responsible
-to take arms against a sea of troubles and by opposing, end them?  
-
-#### Crazy...
+#### Mad Crazy
 To die *(laughs)*, to sleep *(laughs)*, No more;
 
 #### Part II (Realization of Physical Death)      
@@ -16,9 +12,11 @@ We end the heart-ache and the thousand natural shocks
 That flesh is heir to,    
 ’tis a consummation Devoutly to be wish’d.
 
-#### Part III (Crazy.Self Disgust)
+#### Sad Crazy
 To die, to sleep; To sleep: perchance to dream:     
 Ay, there’s the rub;  
+
+#### Part III (Crazy.Self Disgust)
 For in that sleep of death,
 what dreams may come   
 When we have shuffled off this mortal coil, Must give us pause:  
