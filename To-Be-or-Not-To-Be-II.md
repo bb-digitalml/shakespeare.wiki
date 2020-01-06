@@ -22,7 +22,7 @@ what dreams may come
 When we have shuffled off this mortal coil, Must give us pause:  
 there’s the respect That makes calamity of so long life;    
 
-#### Part IV 
+#### Part IV (Realization) 
 But that the dread of something, after death,  
 The **undiscover’d country** from whose bourn   
 No traveller returns,   
