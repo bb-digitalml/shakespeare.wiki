@@ -49,7 +49,7 @@ A month, six months, whatever it takes.
 **5**   
 Right. Except... time has a way of (changing things)--
 
-**FRANCES**
+**FRANCES**    
 No, Harry, it's not time, it's us.  
 You and me. And I'm telling you now that I'll come to you, okay?   
 I'll find you. I will.
@@ -63,7 +63,7 @@ I'll find you. I will.
 **FRANCES** (disentangling)   
 I'm sorry.
 
-*Harry nods, looks at her.** 
+*Harry nods, looks at her.* 
 
 **7**  
 I'll be seeing you, kid.
