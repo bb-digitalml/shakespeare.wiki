@@ -21,9 +21,10 @@ You need me.
 **FRANCES**   
 I know, but... There were so many people in there, Harry.   
 Every time I turned around someone was pressing against me...  
-watching, looking over my shoulder, touching me, grabbing, sticking  things into me. When I feel somebody near me now... anybody...    
-my skin starts to crawl.
-
+watching, looking over my shoulder, touching me, grabbing, sticking  things into me.   
+When I feel somebody near me now... anybody...      
+my skin starts to crawl.  
+  
 You can't change the things they did to me, Harry.     
 Only I can do that.. by myself.  
  
