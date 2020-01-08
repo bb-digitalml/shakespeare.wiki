@@ -1,16 +1,16 @@
 **0**  
 Where to?
 
-**1 (this)**   
+**(this)**   
 This is it, kid. This is our chance.   
 When you got a chance, you better take it.  
 
-**2 (screw)**  
+**(screw)**  
 You don't need to screw around anymore.   
 You don't need Dwayne Steele or Odets or your mother.     
 You need me.  
 
-**3 (a lot)**    
+**(a lot)**    
 Been a lot of years, you know. 
 A long time waiting. For what? 
 End up feeling like a sap.  
