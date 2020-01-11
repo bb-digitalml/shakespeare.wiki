@@ -1,32 +1,37 @@
 **0**  
 Where to?
 
-**(this)**   
+**1**   
+*Oh Harry...*  
 This is it, kid. This is our chance.   
 When you got a chance, you better take it.  
 
-**(screw)**  
+**2**  
+*Yeah, I don't know.*  
 You don't need to screw around anymore.   
 You don't need Dwayne Steele or Odets or your mother.     
 You need me.  
 
-**(a lot)**    
-Been a lot of years, you know. 
-A long time waiting. For what? 
-End up feeling like a sap.  
+**3**   
+*Only I can do that... By myself*   
+Been a lot of years, you know.   
+A long time waiting. For what?   
+End up feeling like a sap.     
 
-**IDK**  
+**4**     
+*Can't you just wait for me*   
 I don't know.  
 
-**Time**   
+**5**     
+*A month, six months, whatever it takes*    
 Right. Except... time has a way of (changing things)--
 
-**Hope**   
-(smiles wistfully)
+**6**     
+*I'll find you. I will*      
+(smiles regretfully)
 I hope so, Frances.
 
-**End**  
+**7**  
+*I'm sorry*  
+(Harry nods, looks at her)  
 I'll be seeing you, kid.
-
-
-
