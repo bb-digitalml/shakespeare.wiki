@@ -15,7 +15,7 @@ Where you belong is the 3rd category.
 The category we refer to as "LOSERS".      
 
 **BEAT**   
-Oh, you're both?    
+But maybe you're both?    
 
 ### Judgment
 In 1985 you were flying for TWA and got busted for carrying drugs.    
