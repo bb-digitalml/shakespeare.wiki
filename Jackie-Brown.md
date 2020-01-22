@@ -1,4 +1,6 @@
-You know, Miss Brown, there's basically 3 types of people that we come along in the performance of our duty.    
+You know, Miss Brown,    
+there's basically 3 types of people that we come along in the performance of our duty.    
+
 1 is, INNOCENT PEOPLE. Victims, witnesses, innocent bystanders... You ain't any of these.   
 
 Then there's 2; CRIMINALS.    
