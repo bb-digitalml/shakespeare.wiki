@@ -11,7 +11,7 @@ Then there's 2; CRIMINALS.
 These sons of bitches have dedicated their lives to a life outside the law.    
 That ain't you either.    
 
-Where you belong is the 3rd category.       
+Where you belong, Miss Brown, is the 3rd category.       
 The category we refer to as "LOSERS".      
 
 **BEAT**   
