@@ -18,7 +18,7 @@ The category we refer to as "LOSERS".
 But maybe you're both?    
 
 ### Judgment
-In 1985 you were flying for TWA and got busted for carrying drugs.    
+Miss Brown, In 1985 you were flying for TWA and got busted for carrying drugs.    
 You were carrying them for a pilot husband of yours.      
 He did time and you got off.    
 But that ended your career with the big airlines, didn't it?    
