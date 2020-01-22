@@ -29,6 +29,7 @@ You're 44 years of age.
 You're flying for the shittiest, little, shuttle-fucking piece of shit Mexican airline that there is.    
 Where you make a whopping $12,000 a year.
     
+If you ask me,    
 That ain't a hulluva lot to show for a 20 year career.            
 And to top it off, you're going to jail.    
 
