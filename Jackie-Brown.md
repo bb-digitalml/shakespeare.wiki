@@ -8,7 +8,7 @@ Victims, witnesses, innocent bystanders...
 You, ain't any of these.   
 
 Then there's 2; CRIMINALS.    
-These sonabitches have dedicated their lives to a life outside the law.    
+These sons of bitches have dedicated their lives to a life outside the law.    
 That ain't you either.    
 
 Where you belong is the 3rd category.       
