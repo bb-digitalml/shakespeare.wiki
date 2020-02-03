@@ -43,4 +43,6 @@ But to do that I need a bill I can pass.
 Ideology is for standing still on a soapbox.     
 I never stand still. I want momentum.
 
+* Power is like real estate. It’s all about location, location, location.
+
 * 
