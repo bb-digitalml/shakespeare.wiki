@@ -1,3 +1,4 @@
+## S1E1
 * If you don’t want to be left standing out in the cold,   
 you can’t ignore the person holding the keys. 
 
@@ -45,4 +46,17 @@ I never stand still. I want momentum.
 
 * Power is like real estate. It’s all about location, location, location.
 
-* 
+## S1E2
+
+* He chose money over power-- In this town, a mistake nearly everyone makes.   
+Money is the McMansion in Sarasota that starts falling apart after ten years.   
+Power is the old stone building that stands for centuries.    
+I cannot respect someone who doesn't see the difference. 
+
+* It's degrading, I know, but when the tit's that big, everybody gets in line.
+
+* We don't get a second chance at a first impression, Donald. You know that.
+
+* What a martyr craves more than anything is a sword to fall on, so you sharpen the blade, hold it at just the right angle  
+
+*
